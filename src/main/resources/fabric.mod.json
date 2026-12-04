@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "spotifylyrics",
+  "version": "1.0.0",
+  "name": "Spotify Lyrics",
+  "description": "Shows your current Spotify song and synced lyrics on the HUD.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.spotifylyrics.SpotifyLyricsMod"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
